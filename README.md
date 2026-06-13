@@ -46,7 +46,7 @@ graph TD
    ```bash
    docker-compose up --build
    ```
-3. Open [http://localhost](http://localhost) in your browser.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ### Option 2: Local Development
 **Backend Setup:**
